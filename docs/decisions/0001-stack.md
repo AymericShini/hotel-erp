@@ -39,4 +39,4 @@ The brief: an internal tool for the housekeeping and reception teams, tier 1, wi
 - A stable public URL needs a domain managed by Cloudflare (about 10 euros a year); without one, only a temporary tunnel URL.
 - The Proxmox VM is isolated from the home network and holds only made-up data.
 - Revisit hosting if the app gets real users (tier 2) or the home server proves unreliable.
-- Runbook A1 installs JDK 25 and Node 24; C2 adds `backend/pom.xml` and `frontend/package.json` to `permissions.ask`.
+- JDK 25 and Node 24 are set up at runbook C2, on the host or in containers; C2 also adds `backend/pom.xml` and `frontend/package.json` to `permissions.ask`.
