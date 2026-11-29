@@ -41,4 +41,4 @@ To be determined
 
 ## Open questions
 
-Style of the ERP visualy
+Visual style: answered in `docs/decisions/0002-ui.md` (minimal, easy to read, clarity over decoration).

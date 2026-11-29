@@ -10,6 +10,8 @@ The only vocabulary used in code, tests, issues and UI. No synonyms.
 | Room board       | Front office | The screen listing every room with its room condition and occupancy. Reception and housekeeping both use it. |
 | Stay             | Front office | One guest party's period in one room, from arrival date to departure date.                                   |
 | Arrival          | Front office | A stay that starts today.                                                                                    |
+| Check in         | Front office | The guest party arrives and its stay starts.                                                                 |
+| Check out        | Front office | The guest party leaves and its stay ends; the room becomes dirty.                                            |
 | Departure        | Front office | A stay that ends today.                                                                                      |
 | Stayover         | Front office | A stay that continues past today.                                                                            |
 | Occupancy        | Front office | Whether a room is vacant or occupied right now. Comes from the front office or an external system (Opera).   |
