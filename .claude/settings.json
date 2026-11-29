@@ -10,7 +10,15 @@
       "Edit(./**/*.pem)",
       "Edit(./**/*.key)"
     ],
-    "ask": ["Edit(./.github/**)", "Edit(./.githooks/**)", "Edit(./.claude/**)"]
+    "ask": [
+      "Edit(./.github/**)",
+      "Edit(./.githooks/**)",
+      "Edit(./.claude/**)",
+      "Bash(git push:*)",
+      "PowerShell(git push:*)",
+      "Bash(gh repo create:*)",
+      "Bash(gh pr create:*)"
+    ]
   },
   "hooks": {
     "PreToolUse": [
