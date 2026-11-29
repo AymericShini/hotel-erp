@@ -1,4 +1,4 @@
-# 0001. Java and Angular modular monolith, self-hosted on Proxmox
+# 0001. Java and Angular modular monolith, self-hosted
 
 Date: 2026-11-27
 Status: accepted
@@ -19,7 +19,7 @@ The brief: an internal tool for the housekeeping and reception teams, tier 1, wi
 | Tests         | JUnit 5, ArchUnit, Testcontainers (real PostgreSQL), Playwright for end to end                |
 | Opera         | A port in Front office with a fake adapter until a real integration is needed                 |
 | Route planner | Plain Java greedy planner behind a port; a solver library only if R-HK-003 shows it is needed |
-| Hosting       | A VM on the home Proxmox server running Docker Compose, published through a Cloudflare Tunnel |
+| Hosting       | A self-hosted Linux VM running Docker Compose, published through an outbound tunnel           |
 
 ## Options considered
 
@@ -29,14 +29,14 @@ The brief: an internal tool for the housekeeping and reception teams, tier 1, wi
 - Gradle: rejected, Maven is more common locally and its build is declarative.
 - Microservices: rejected, three contexts do not justify separate deployments.
 - Render or Railway free tier: rejected, free services sleep when idle and the free database expires.
-- Oracle Cloud Always Free VM: kept as the fallback if the home server is not reachable enough; the same Compose file runs there.
-- Paid VPS: rejected, costs money for no gain over Proxmox at this stage.
-- Opening a port on the home router: rejected, the tunnel needs no inbound port and hides the home IP.
+- Oracle Cloud Always Free VM: kept as the fallback if the self-hosted VM is not reachable enough; the same Compose file runs there.
+- Paid VPS: rejected, costs money for no gain over self-hosting at this stage.
+- Opening an inbound port: rejected, the tunnel needs none.
 
 ## Consequences
 
-- Hosting is free; uptime depends on the home server and its internet line.
-- A stable public URL needs a domain managed by Cloudflare (about 10 euros a year); without one, only a temporary tunnel URL.
-- The Proxmox VM is isolated from the home network and holds only made-up data.
-- Revisit hosting if the app gets real users (tier 2) or the home server proves unreliable.
+- Hosting is free; uptime depends on the self-hosted machine and its connection.
+- A stable public URL needs a domain (about 10 euros a year); without one, only a temporary tunnel URL.
+- The VM is isolated from other networks and holds only made-up data.
+- Revisit hosting if the app gets real users (tier 2) or the self-hosted machine proves unreliable.
 - JDK 25 and Node 24 are set up at runbook C1, on the host or in containers; C1 also adds `backend/pom.xml` and `frontend/package.json` to `permissions.ask`.
