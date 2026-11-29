@@ -24,7 +24,7 @@ A project may add types in its own config (for example `phase` for milestone com
 - Body: only when the why is not obvious. Blank line before it, lines at most 100 characters.
 - Breaking change: `!` after the scope (`feat(api)!: rename job_id to id`), explained in a `BREAKING CHANGE:` footer.
 - Trailers: AI-authored commits end with the `Co-Authored-By` line the tool provides.
-- One logical change per commit. Code and its tests go together. No "wip" or "fix stuff" on a branch that will be reviewed.
+- One logical change per commit. For code, that is one function or one task, small enough to read in one sitting; code and its tests go together. Generated code (scaffolds, lockfiles) is a commit of its own, never mixed with written code. No "wip" or "fix stuff" on a branch that will be reviewed.
 
 Examples:
 
