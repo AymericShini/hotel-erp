@@ -1,0 +1,19 @@
+// Design tokens from docs/decisions/0002-ui.md. This file is the only place these values live.
+:root {
+  --erp-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --erp-text-size: 16px;
+  --erp-text-size-phone: 18px;
+  --erp-space: 4px;
+  --erp-touch-target: 48px;
+
+  --erp-surface: #ffffff;
+  --erp-text: #1a1a1a;
+  --erp-border: #d0d0d0;
+  --erp-accent: #1d4ed8;
+
+  --erp-condition-dirty: #b45309;
+  --erp-condition-clean: #15803d;
+  --erp-condition-inspected: #1e3a8a;
+  --erp-condition-out-of-order: #4b5563;
+  --erp-status-conflict: #b91c1c;
+}
