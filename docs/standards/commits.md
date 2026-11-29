@@ -18,9 +18,9 @@ A project may add types in its own config (for example `phase` for milestone com
 
 ## Rules
 
-- Description: lowercase first letter, no trailing period, imperative mood ("add", not "added"). Proper nouns later in the line keep their case (`migrate PersonalInfo to Pydantic v2 validators`).
+- Description: lowercase first letter, no trailing period, imperative mood ("add", not "added"). Proper nouns later in the line keep their case (`map Opera stays to the Stay aggregate`).
 - Header: at most 72 characters.
-- Scope: preferred, kebab-case, names the subsystem or context (`api`, `parser`, `reservations`). A missing scope is a warning, not an error.
+- Scope: preferred, kebab-case, names the subsystem or context (`api`, `housekeeping`, `front-office`). A missing scope is a warning, not an error.
 - Body: only when the why is not obvious. Blank line before it, lines at most 100 characters.
 - Breaking change: `!` after the scope (`feat(api)!: rename job_id to id`), explained in a `BREAKING CHANGE:` footer.
 - Trailers: AI-authored commits end with the `Co-Authored-By` line the tool provides.
@@ -29,10 +29,10 @@ A project may add types in its own config (for example `phase` for milestone com
 Examples:
 
 ```
-feat(parser): add confidence score to work experience extraction
-fix(api): handle empty PDF text in stream endpoint
-refactor(model): migrate PersonalInfo to Pydantic v2 validators
-chore: bump groq to 0.11, update lockfile
+feat(housekeeping): order each route to cut walking time
+fix(front-office): reject a stay that departs before it arrives
+refactor(property): extract room location value object
+chore: bump spring boot to 4.2.1, update lockfile
 ```
 
 ## Pull requests

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-<One sentence: what this project is.> Stakes tier: <1 or 2>. Standards version: standards@901c7a8.
+<One sentence: what this project is.> Stakes tier: <1 or 2>. Standards version: standards@81d28b5.
 
 ## Commands
 
