@@ -5,7 +5,7 @@ The line between engineering and vibe coding is review. If you read the code and
 ## Rules
 
 1. **You own every committed line.** If you cannot explain it, it does not merge.
-2. **Small batches.** One request, one pull request. Large AI diffs are not reviewable, so they are not allowed.
+2. **Small batches.** One request, one branch, one pull request ([commits.md](commits.md#branches-and-pull-requests)). Large AI diffs are not reviewable, so they are not allowed.
 3. **Plan before non-trivial code.** Write the request ([feature-request.md](feature-request.md)), then a short plan, then tests, then code.
 4. **Evidence, not claims.** "Done" means the check command and CI are green, with the output in hand.
 5. **Independent review.** A different model than the author, plus a human who reads the diff. Humans spend attention on intent, architecture and security.
@@ -20,11 +20,11 @@ The line between engineering and vibe coding is review. If you read the code and
 
 This table is the only definition of the tiers; other files refer to it. The project's tier is written in `docs/00-brief.md`.
 
-| Tier | Example                     | Spec                    | Minimum harness                                                                                                                |
-| ---- | --------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| 0    | Throwaway spike             | None                    | None. It never ships, and is deleted or restarted at tier 1.                                                                   |
-| 1    | Internal tool               | Half a page of criteria | `AGENTS.md`, ADRs, strict types, lint, format, tests, pre-commit hook, agent stop hook, CI, commit lint, cross-model AI review |
-| 2    | Production or customer data | Full spec               | Tier 1 plus mutation testing, branch protection, secret scanning, reversible migrations                                        |
+| Tier | Example                     | Spec                    | Minimum harness                                                                                                                                                           |
+| ---- | --------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0    | Throwaway spike             | None                    | None. It never ships, and is deleted or restarted at tier 1.                                                                                                              |
+| 1    | Internal tool               | Half a page of criteria | `AGENTS.md`, ADRs, strict types, lint, format, tests, pre-commit hook, agent stop hook, CI, commit lint, branch hooks, branch protection on `main`, cross-model AI review |
+| 2    | Production or customer data | Full spec               | Tier 1 plus mutation testing, secret scanning, reversible migrations                                                                                                      |
 
 ## Harness shape
 
