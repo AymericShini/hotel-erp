@@ -35,8 +35,14 @@ refactor(property): extract room location value object
 chore: bump spring boot to 4.2.1, update lockfile
 ```
 
-## Pull requests
+## Branches and pull requests
 
+- `main` changes only through a pull request. Never commit on `main` or push to it. The only exception is a new repository: its first commit, and the first push that creates `main`.
+- One branch per slice or purpose, started from an up-to-date `main` and named `<type>/<short-description>`, for example `feat/room-list`.
+- One pull request per branch, into `main`, small enough to review as a whole. If it has two purposes or is too big to review in one go, split it before opening it.
+- If a branch needs another one that isn't merged yet, open one pull request at a time. After each merge, update the next branch on `main` before opening its pull request.
+- A human reviews the whole pull request and merges it. An agent never merges, approves or turns on auto-merge.
+- Delete the branch after it is merged.
 - Squash-merge. The pull request title becomes the commit header, so it follows the same format.
 - The description links the request (`closes #12`) and fills the pull request template.
 

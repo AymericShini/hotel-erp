@@ -12,6 +12,7 @@ A change merges only when every item is true. Items marked (T2) apply to tier 2 
 ## Sensors
 
 - [ ] The project's check command passes locally: types, lint, format, tests
+- [ ] The change is on its own branch, and its pull request into `main` can be reviewed as a whole
 - [ ] CI is green on the pull request
 - [ ] Commits and the pull request title pass commit lint ([commits.md](commits.md))
 - [ ] Mutation score on changed domain code is acceptable (T2)
